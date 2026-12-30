@@ -22,13 +22,19 @@ public class ConfigScreen extends Screen {
          *///?}
     }
 
-    //? if >= 26.3 {
+    //? if >= 26.4 {
     @Override
+    public void extractRenderState(GuiGraphicsExtractor graphics) {
+        super.extractRenderState(graphics);
+        graphics.text(font, "Hello, world", width / 2, height / 2, 0xFFFFFFFF);
+    }
+    //? } else if >= 26.3 {
+    /*@Override
     public void extractRenderState(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float delta) {
         super.extractRenderState(graphics, mouseX, mouseY, delta);
         graphics.text(font, "Hello, world", width / 2, height / 2, 0xFFFFFFFF);
     }
-    //? } else {
+    *///? } else {
     /*@Override
     public void render(DrawContext context, int mouseX, int mouseY, float delta) {
         super.render(context, mouseX, mouseY, delta);

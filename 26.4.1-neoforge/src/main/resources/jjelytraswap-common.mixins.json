@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "io.github.jumperonjava.jjelytraswap.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+  ],
+  "client": [
+    "SwapCheckMixin",
+    "PoisonKeySanitizerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

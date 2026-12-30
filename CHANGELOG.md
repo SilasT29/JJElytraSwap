@@ -1,3 +1,12 @@
+# JJElytraSwap 2.5.0
+
+- Added support for Minecraft 26.4.1 (Fabric + NeoForge)
+  - `Screen.extractRenderState(GuiGraphicsExtractor)` lost its mouse/delta parameters in 26.4 — `ConfigScreen` follows the new signature
+  - Architectury Loom 1.17.495 (fixes parsing of the `-mojang` suffixed library versions in the 26.4.1 version json)
+  - Fabric API 0.170.1+26.4.1, ModMenu 22.0.0-rc.3, NeoForge 26.4.1.7-beta
+  - 26.4+ Fabric API jars are built with a newer Loom; `loom.ignoreDependencyLoomVersionValidation=true` skips that check (unobfuscated target, nothing is remapped)
+- 26.3 support unchanged (still builds, Fabric + NeoForge)
+
 # JJElytraSwap 2.4.0
 
 - Added support for Minecraft 26.3 "Wilderness Bound" (Fabric + NeoForge)
